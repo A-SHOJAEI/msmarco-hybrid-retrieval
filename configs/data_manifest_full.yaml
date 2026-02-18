@@ -1,0 +1,39 @@
+# SHA256 values are intentionally nullable here because official MS MARCO mirrors
+# have historically not provided stable checksums in metadata. The downloader will
+# verify SHA256/MD5 whenever provided, and fall back to size checks when available.
+files:
+  - filename: collection.tar.gz
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/collection.tar.gz
+    sha256: null
+    md5: null
+    size_bytes: null
+
+  - filename: queries.tar.gz
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/queries.tar.gz
+    sha256: null
+    md5: null
+    size_bytes: null
+
+  - filename: qrels.train.tsv
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/qrels.train.tsv
+    sha256: null
+    md5: null
+    size_bytes: null
+
+  - filename: qrels.dev.tsv
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/qrels.dev.tsv
+    sha256: null
+    md5: null
+    size_bytes: null
+
+  - filename: triples.train.small.tar.gz
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/triples.train.small.tar.gz
+    sha256: null
+    md5: null
+    size_bytes: null
+
+  - filename: top1000.dev.tar.gz
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/top1000.dev.tar.gz
+    sha256: null
+    md5: null
+    size_bytes: null
